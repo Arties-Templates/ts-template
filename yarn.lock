@@ -1620,9 +1620,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"commitizen@npm:5.0.1":
-  version: 5.0.1
-  resolution: "commitizen@npm:5.0.1"
+"commitizen@npm:5.0.2":
+  version: 5.0.2
+  resolution: "commitizen@npm:5.0.2"
   dependencies:
     cachedir: 2.4.0
     cz-conventional-changelog: 3.3.0
@@ -1636,7 +1636,7 @@ __metadata:
     commitizen: bin/commitizen
     cz: bin/git-cz
     git-cz: bin/git-cz
-  checksum: b73f6922b6e7528df5a1d27127f806c606d540c2301bbe250f07c4e25dedb9b6a4970e52b0717367a44065439a040dc09ef4da261e0c4006f38c3f0ad01b3ab6
+  checksum: 1b601fcc242290493978c6b5cea639403a1ea940290aef0ca91d10c0c29870fe25d9b37d015cda295d2bca704b75b6306972db04faef234c080f411c41e01a56
   languageName: node
   linkType: hard
 
@@ -3931,7 +3931,7 @@ __metadata:
     "@commitlint/cz-commitlint": 21.3.0
     "@types/node": 24.19.4
     ava: 6.4.1
-    commitizen: 5.0.1
+    commitizen: 5.0.2
     eslint: 10.16.0
     husky: 9.1.7
     inquirer: 14.3.1
