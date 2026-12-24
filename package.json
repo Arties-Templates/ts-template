@@ -29,8 +29,8 @@
     "commitizen": "6.1.0",
     "eslint": "10.17.0",
     "husky": "9.1.7",
-    "inquirer": "16.0.1",
-    "lint-staged": "17.7.0",
+    "inquirer": "16.0.2",
+    "lint-staged": "17.7.1",
     "pinst": "3.0.0",
     "ts-node": "10.9.2",
     "typescript": "4.9.5"
