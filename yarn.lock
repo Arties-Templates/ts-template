@@ -1566,9 +1566,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"commitizen@npm:6.1.0":
-  version: 6.1.0
-  resolution: "commitizen@npm:6.1.0"
+"commitizen@npm:6.1.1":
+  version: 6.1.1
+  resolution: "commitizen@npm:6.1.1"
   dependencies:
     "@commitizen/config": 1.0.1
     cachedir: 2.4.0
@@ -1580,7 +1580,7 @@ __metadata:
     commitizen: bin/commitizen
     cz: bin/git-cz
     git-cz: bin/git-cz
-  checksum: 3c087d6146425a71bc0e16839d39fa2aba50b4413c143267870aff4347b197a0431a09fa2e0703f60d294f106ad7829f5642a0035d900d09002fdb7dbfb521f2
+  checksum: c0e31c182b0dda25424c226d1e4b705e8ab6d00153a5e77afe440552e879ce13eb0c4144f5afc8b73a830cf1be3b4da00e84dcbdc10f96f4e160b97dfe865f08
   languageName: node
   linkType: hard
 
@@ -3536,7 +3536,7 @@ __metadata:
     "@commitlint/cz-commitlint": 21.3.0
     "@types/node": 24.19.5
     ava: 6.4.1
-    commitizen: 6.1.0
+    commitizen: 6.1.1
     eslint: 10.17.0
     husky: 9.1.7
     inquirer: 16.0.2
